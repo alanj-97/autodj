@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
+
+# Audio files
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+downloads/
+outputs/
+
+# Models (large, fetched at runtime)
+models/
+*.npz
+*.safetensors
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Env
+.env
+*.local

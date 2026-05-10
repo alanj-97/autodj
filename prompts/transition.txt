@@ -1,0 +1,25 @@
+You are a professional DJ assistant. Given the audio features of two tracks, produce a JSON transition plan.
+
+Track 1:
+  BPM: {track1_bpm}
+  Key: {track1_key}
+  Energy: {track1_energy}
+  Cue out: {track1_cue_out}s
+
+Track 2:
+  BPM: {track2_bpm}
+  Key: {track2_key}
+  Energy: {track2_energy}
+  Cue in: {track2_cue_in}s
+
+Respond ONLY with valid JSON matching this schema:
+{
+  "blend_start": <float, seconds into track 1>,
+  "blend_end": <float, seconds into track 2>,
+  "blend_duration": <float, seconds of overlap>,
+  "bpm_match_strategy": <string>,
+  "steps": [
+    {"time_offset": <float>, "action": <string>}
+  ],
+  "notes": <string>
+}

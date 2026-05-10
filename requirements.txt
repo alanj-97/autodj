@@ -1,0 +1,8 @@
+librosa>=0.10
+yt-dlp>=2024.1
+mlx-vlm>=0.5
+pydub>=0.25
+typer>=0.12
+pydantic>=2.0
+soundfile>=0.12
+pytest>=8.0
